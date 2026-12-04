@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="vi" data-theme-mode="system">
+  <head>
+    <meta charset="utf-8" />
+    <title>ToolHub — Công cụ trực tuyến miễn phí</title>
+    <base href="/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="ToolHub — bộ công cụ trực tuyến miễn phí, nhanh chóng và riêng tư."
+    />
+    <meta name="theme-color" content="#f7f9fc" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="ToolHub — Công cụ trực tuyến miễn phí" />
+    <meta
+      property="og:description"
+      content="Những tiện ích nhỏ, nhanh và dễ dùng — giúp bạn xử lý công việc ngay trên trình duyệt."
+    />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <script>
+      (() => {
+        try {
+          const mode = localStorage.getItem('th.theme.mode');
+          if (mode === 'light' || mode === 'dark' || mode === 'system') {
+            document.documentElement.dataset['themeMode'] = mode;
+          }
+        } catch (error) {
+          console.warn('Could not read the saved ToolHub theme preference.', error);
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <th-root></th-root>
+  </body>
+</html>

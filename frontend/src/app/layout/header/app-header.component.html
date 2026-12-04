@@ -1,0 +1,59 @@
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" routerLink="/" aria-label="ToolHub — về trang chủ" (click)="closeMenu()">
+      <span class="brand__mark"><th-icon name="wrench" [size]="20" /></span>
+      <span class="brand__name">Tool<span>Hub</span></span>
+    </a>
+
+    <nav class="primary-nav" aria-label="Điều hướng chính">
+      <a routerLink="/" fragment="tools">Trang chủ</a>
+      <a routerLink="/" fragment="categories">Công cụ</a>
+      <a routerLink="/" fragment="about">Giới thiệu</a>
+    </nav>
+
+    <label class="header-search">
+      <th-icon name="search" [size]="17" />
+      <span class="visually-hidden">Tìm công cụ</span>
+      <input
+        type="search"
+        autocomplete="off"
+        placeholder="Tìm công cụ..."
+        [value]="search.query()"
+        (input)="updateQuery($event)"
+      />
+      @if (search.query()) {
+        <button
+          class="search-clear"
+          type="button"
+          aria-label="Xóa nội dung tìm kiếm"
+          (click)="search.clear()"
+        >
+          <th-icon name="x" [size]="15" />
+        </button>
+      }
+    </label>
+
+    <div class="header-actions">
+      <th-theme-toggle />
+      <a class="explore-link" routerLink="/" fragment="tools">Khám phá</a>
+      <button
+        class="mobile-menu-toggle"
+        type="button"
+        [attr.aria-expanded]="menuOpen()"
+        aria-controls="mobile-navigation"
+        [attr.aria-label]="menuOpen() ? 'Đóng menu' : 'Mở menu'"
+        (click)="toggleMenu()"
+      >
+        <th-icon [name]="menuOpen() ? 'x' : 'menu'" [size]="20" />
+      </button>
+    </div>
+  </div>
+
+  @if (menuOpen()) {
+    <nav class="mobile-nav" id="mobile-navigation" aria-label="Điều hướng di động">
+      <a routerLink="/" fragment="tools" (click)="closeMenu()">Trang chủ</a>
+      <a routerLink="/" fragment="categories" (click)="closeMenu()">Danh mục công cụ</a>
+      <a routerLink="/" fragment="about" (click)="closeMenu()">Giới thiệu</a>
+    </nav>
+  }
+</header>

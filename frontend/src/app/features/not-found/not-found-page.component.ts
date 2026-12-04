@@ -1,0 +1,11 @@
+import { Component } from '@angular/core';
+import { RouterLink } from '@angular/router';
+import { ThIconComponent } from '../../shared/design-system/icon/th-icon.component';
+
+@Component({
+  selector: 'th-not-found-page',
+  imports: [RouterLink, ThIconComponent],
+  templateUrl: './not-found-page.component.html',
+  styleUrl: './not-found-page.component.scss',
+})
+export class NotFoundPageComponent {}

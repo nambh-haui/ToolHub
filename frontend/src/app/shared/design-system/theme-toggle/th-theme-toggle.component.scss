@@ -1,0 +1,22 @@
+.theme-toggle {
+  display: inline-grid;
+  width: 2.5rem;
+  height: 2.5rem;
+  flex: 0 0 auto;
+  place-items: center;
+  border: 1px solid var(--th-color-border-primary);
+  border-radius: var(--th-radius-full);
+  background: var(--th-color-bg-surface);
+  color: var(--th-color-text-secondary);
+  cursor: pointer;
+  transition:
+    background-color 140ms ease,
+    color 140ms ease,
+    border-color 140ms ease;
+}
+
+.theme-toggle:hover {
+  border-color: var(--th-color-border-strong);
+  background: var(--th-color-bg-surface-hover);
+  color: var(--th-color-text-primary);
+}

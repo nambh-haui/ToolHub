@@ -1,0 +1,113 @@
+<div class="design-page">
+  <header class="design-heading">
+    <div>
+      <p class="page-kicker">ToolHub foundations</p>
+      <h1>Design System</h1>
+      <p>
+        Thành phần và token dùng chung cho giao diện ToolHub. Trang này chỉ khả dụng trong môi
+        trường phát triển.
+      </p>
+    </div>
+    <th-theme-toggle />
+  </header>
+
+  <section class="design-section" aria-labelledby="color-title">
+    <div class="section-heading">
+      <div>
+        <p class="section-kicker">01 · Foundations</p>
+        <h2 id="color-title">Màu sắc ngữ nghĩa</h2>
+      </div>
+      <span class="section-caption">Thay theme để xem token cập nhật</span>
+    </div>
+    <div class="color-grid">
+      @for (color of colors; track color.key) {
+        <div class="color-swatch">
+          <span
+            class="color-swatch__chip"
+            [class.color-swatch__chip--brand]="color.key === 'brand'"
+            [class.color-swatch__chip--text]="color.key === 'text'"
+            [class.color-swatch__chip--surface]="color.key === 'surface'"
+            [class.color-swatch__chip--border]="color.key === 'border'"
+            [class.color-swatch__chip--positive]="color.key === 'positive'"
+            [class.color-swatch__chip--negative]="color.key === 'negative'"
+            [class.color-swatch__chip--warning]="color.key === 'warning'"
+            [class.color-swatch__chip--focus]="color.key === 'focus'"
+          ></span>
+          <span class="color-swatch__label">{{ color.label }}</span>
+          <code>{{ color.token }}</code>
+        </div>
+      }
+    </div>
+  </section>
+
+  <section class="design-section" aria-labelledby="type-title">
+    <div class="section-heading">
+      <div>
+        <p class="section-kicker">02 · Typography</p>
+        <h2 id="type-title">Kiểu chữ Inter</h2>
+      </div>
+    </div>
+    <div class="type-specimens">
+      <p class="type-specimen type-specimen--display">Mọi thứ gọn trong một nơi.</p>
+      <p class="type-specimen type-specimen--heading">Heading / 24</p>
+      <p class="type-specimen type-specimen--body">Body / 16 — Công cụ nhỏ, hữu ích mỗi ngày.</p>
+      <p class="type-specimen type-specimen--caption">Caption / 12 — Nội dung bổ trợ</p>
+    </div>
+  </section>
+
+  <section class="design-section" aria-labelledby="button-title">
+    <div class="section-heading">
+      <div>
+        <p class="section-kicker">03 · Components</p>
+        <h2 id="button-title">Button & controls</h2>
+      </div>
+    </div>
+    <div class="component-demo">
+      <div class="component-demo__row">
+        <th-button>
+          <th-icon name="sparkles" [size]="16" />
+          Primary
+        </th-button>
+        <th-button variant="secondary">Secondary</th-button>
+        <th-button variant="ghost">Ghost</th-button>
+        <th-button disabled>Disabled</th-button>
+        <th-theme-toggle />
+      </div>
+      <div class="component-demo__row component-demo__row--fields">
+        <label class="demo-field">
+          <span>Text input</span>
+          <input type="text" placeholder="Nhập nội dung..." />
+        </label>
+        <label class="demo-field">
+          <span>Select</span>
+          <select>
+            <option>Chọn danh mục</option>
+            <option>Công cụ lập trình</option>
+          </select>
+        </label>
+      </div>
+      <div class="alert-examples">
+        <p class="demo-alert demo-alert--positive">
+          <th-icon name="check" [size]="17" />
+          Thao tác đã hoàn tất.
+        </p>
+        <p class="demo-alert demo-alert--warning">
+          <th-icon name="circle-dollar-sign" [size]="17" />
+          Đây là trạng thái cảnh báo.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="design-section" aria-labelledby="card-title">
+    <div class="section-heading">
+      <div>
+        <p class="section-kicker">04 · Patterns</p>
+        <h2 id="card-title">Tool card</h2>
+      </div>
+    </div>
+    <div class="card-example">
+      <th-tool-card [tool]="exampleTool" />
+    </div>
+  </section>
+</div>

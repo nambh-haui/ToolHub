@@ -1,0 +1,59 @@
+<div class="home-page">
+  <section class="home-intro" aria-labelledby="home-title">
+    <div class="intro-eyebrow">
+      <th-icon name="sparkles" [size]="15" />
+      Công cụ trực tuyến cho công việc mỗi ngày
+    </div>
+    <h1 id="home-title">Mọi công cụ bạn cần,<br /><span>gọn trong một nơi.</span></h1>
+    <p>Những tiện ích nhỏ, nhanh và dễ dùng — giúp bạn xử lý công việc ngay trên trình duyệt.</p>
+    <div class="privacy-note">
+      <th-icon name="shield-check" [size]="16" />
+      <span>JSON Formatter xử lý dữ liệu ngay trên thiết bị của bạn.</span>
+    </div>
+  </section>
+
+  <section class="tools-section" id="tools" aria-labelledby="tools-title">
+    <div class="tools-heading">
+      <div>
+        <p class="section-kicker">Khám phá ToolHub</p>
+        <h2 id="tools-title">Công cụ nổi bật</h2>
+      </div>
+      <span class="tool-count">{{ filteredTools().length }} công cụ</span>
+    </div>
+
+    <nav class="category-filters" id="categories" aria-label="Lọc theo danh mục">
+      @for (category of categories; track category.value) {
+        <button
+          type="button"
+          class="category-chip"
+          [class.category-chip--active]="activeCategory() === category.value"
+          [attr.aria-pressed]="activeCategory() === category.value"
+          (click)="activeCategory.set(category.value)"
+        >
+          {{ category.label }}
+        </button>
+      }
+    </nav>
+
+    @if (filteredTools().length) {
+      <div class="tools-grid">
+        @for (tool of filteredTools(); track tool.slug) {
+          <th-tool-card [tool]="tool" />
+        }
+      </div>
+    } @else {
+      <div class="empty-state" role="status">
+        <span class="empty-state__icon"><th-icon name="search" [size]="22" /></span>
+        <h3>Chưa tìm thấy công cụ phù hợp</h3>
+        <p>Thử từ khóa khác hoặc xóa bộ lọc để xem toàn bộ công cụ.</p>
+        <button
+          type="button"
+          class="clear-filters"
+          (click)="search.clear(); activeCategory.set('all')"
+        >
+          Xóa bộ lọc
+        </button>
+      </div>
+    }
+  </section>
+</div>

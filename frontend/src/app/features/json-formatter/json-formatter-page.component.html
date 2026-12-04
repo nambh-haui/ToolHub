@@ -1,0 +1,98 @@
+<div class="json-page">
+  <nav class="breadcrumbs" aria-label="Đường dẫn">
+    <a routerLink="/">Trang chủ</a>
+    <th-icon name="arrow-right" [size]="14" />
+    <span>JSON Formatter</span>
+  </nav>
+
+  <header class="tool-header">
+    <span class="tool-header__icon"><th-icon name="braces" [size]="24" /></span>
+    <div>
+      <p class="tool-kicker">Công cụ lập trình</p>
+      <h1>JSON Formatter</h1>
+      <p class="tool-description">
+        Định dạng, kiểm tra cú pháp hoặc làm gọn JSON ngay trong trình duyệt.
+      </p>
+    </div>
+  </header>
+
+  <section class="formatter" aria-label="Trình định dạng JSON">
+    <div class="formatter__toolbar">
+      <div class="indent-control">
+        <label for="json-indent">Thụt lề</label>
+        <select id="json-indent" [value]="indent()" (change)="updateIndent($event)">
+          <option value="2">2 khoảng trắng</option>
+          <option value="4">4 khoảng trắng</option>
+        </select>
+      </div>
+      <div class="toolbar-actions">
+        <th-button variant="ghost" size="sm" (click)="clear()">Xóa</th-button>
+        <th-button variant="secondary" size="sm" (click)="format(true)"> Làm gọn </th-button>
+        <th-button size="sm" (click)="format()">
+          <th-icon name="wand" [size]="16" />
+          Định dạng
+        </th-button>
+      </div>
+    </div>
+
+    <div class="formatter__panels">
+      <div class="editor-panel">
+        <label class="panel-label" for="json-source">JSON đầu vào</label>
+        <textarea
+          id="json-source"
+          spellcheck="false"
+          autocapitalize="off"
+          autocomplete="off"
+          aria-describedby="privacy-hint"
+          [value]="source()"
+          (input)="updateSource($event)"
+        ></textarea>
+      </div>
+
+      <div class="editor-panel editor-panel--output">
+        <div class="panel-label-row">
+          <label class="panel-label" for="json-output">Kết quả</label>
+          @if (result()) {
+            <button
+              class="copy-button"
+              type="button"
+              [attr.aria-label]="copied() ? 'Đã sao chép JSON' : 'Sao chép JSON'"
+              (click)="copyResult()"
+            >
+              <th-icon [name]="copied() ? 'check' : 'copy'" [size]="15" />
+              {{ copied() ? 'Đã sao chép' : 'Sao chép' }}
+            </button>
+          }
+        </div>
+        @if (copyError(); as message) {
+          <p class="copy-error" role="alert">{{ message }}</p>
+        }
+        @if (error(); as parseError) {
+          <div class="parse-error" role="alert">
+            <strong>JSON không hợp lệ</strong>
+            <p>{{ parseError.message }}</p>
+            @if (parseError.line && parseError.column) {
+              <span>Dòng {{ parseError.line }}, cột {{ parseError.column }}</span>
+            }
+          </div>
+        } @else if (result()) {
+          <pre id="json-output"><code>{{ result() }}</code></pre>
+        } @else {
+          <div class="output-placeholder">
+            Kết quả sẽ xuất hiện ở đây sau khi bạn định dạng JSON.
+          </div>
+        }
+      </div>
+    </div>
+
+    <div class="privacy-hint" id="privacy-hint">
+      <th-icon name="shield-check" [size]="16" />
+      <span>Dữ liệu được xử lý ngay trên thiết bị, không tải lên máy chủ.</span>
+    </div>
+  </section>
+
+  <section class="how-it-works" aria-labelledby="how-title">
+    <h2 id="how-title">Cách sử dụng</h2>
+    <p>Dán JSON vào khung đầu vào, chọn kiểu thụt lề rồi nhấn “Định dạng”.</p>
+  </section>
+</div>

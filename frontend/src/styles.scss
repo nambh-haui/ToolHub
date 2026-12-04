@@ -1,0 +1,227 @@
+@use '@fontsource-variable/inter';
+
+:root {
+  color-scheme: light;
+
+  --th-color-brand-50: #eff6ff;
+  --th-color-brand-100: #dbeafe;
+  --th-color-brand-500: #3b82f6;
+  --th-color-brand-600: #2563eb;
+  --th-color-brand-700: #1d4ed8;
+  --th-color-brand-primary: var(--th-color-brand-600);
+  --th-color-brand-primary-hover: var(--th-color-brand-700);
+  --th-color-text-primary: #172033;
+  --th-color-text-secondary: #536176;
+  --th-color-text-tertiary: #78869a;
+  --th-color-text-disabled: #a7b0be;
+  --th-color-bg-page: #f7f9fc;
+  --th-color-bg-surface: #fff;
+  --th-color-bg-surface-hover: #f8fafc;
+  --th-color-bg-muted: #f1f5f9;
+  --th-color-bg-brand-subtle: var(--th-color-brand-50);
+  --th-color-border-primary: #e5eaf1;
+  --th-color-border-strong: #d5deea;
+  --th-color-border-brand: #bfdbfe;
+  --th-color-focus-ring: #3b82f6;
+  --th-color-positive: #15803d;
+  --th-color-positive-subtle: #f0fdf4;
+  --th-color-negative: #b42318;
+  --th-color-negative-subtle: #fff1f0;
+  --th-color-warning: #a65f00;
+  --th-color-warning-subtle: #fffaeb;
+  --th-color-icon-mint-bg: #e7f8f2;
+  --th-color-icon-mint: #16846b;
+  --th-color-icon-violet-bg: #f1edff;
+  --th-color-icon-violet: #7153c8;
+  --th-color-icon-amber-bg: #fff4dc;
+  --th-color-icon-amber: #a96508;
+  --th-color-icon-sky-bg: #e8f4ff;
+  --th-color-icon-sky: #2672bd;
+  --th-color-shadow: #101828;
+  --th-font-family: 'Inter Variable', inter, 'Segoe UI', sans-serif;
+  --th-font-size-xs: 0.75rem;
+  --th-font-size-sm: 0.875rem;
+  --th-font-size-md: 1rem;
+  --th-font-size-lg: 1.125rem;
+  --th-font-size-xl: 1.25rem;
+  --th-font-size-2xl: 1.5rem;
+  --th-font-size-3xl: 1.875rem;
+  --th-font-size-4xl: 2.5rem;
+  --th-line-height-sm: 1rem;
+  --th-line-height-md: 1.5rem;
+  --th-line-height-lg: 1.75rem;
+  --th-line-height-xl: 2rem;
+  --th-line-height-display: 1.15;
+  --th-spacing-none: 0;
+  --th-spacing-xxs: 0.125rem;
+  --th-spacing-xs: 0.25rem;
+  --th-spacing-sm: 0.375rem;
+  --th-spacing-md: 0.5rem;
+  --th-spacing-lg: 0.625rem;
+  --th-spacing-xl: 0.75rem;
+  --th-spacing-2xl: 1rem;
+  --th-spacing-3xl: 1.25rem;
+  --th-spacing-4xl: 1.5rem;
+  --th-spacing-5xl: 2rem;
+  --th-spacing-6xl: 2.5rem;
+  --th-spacing-7xl: 3rem;
+  --th-spacing-8xl: 4rem;
+  --th-radius-xs: 0.25rem;
+  --th-radius-sm: 0.375rem;
+  --th-radius-md: 0.5rem;
+  --th-radius-lg: 0.75rem;
+  --th-radius-xl: 1rem;
+  --th-radius-2xl: 1.25rem;
+  --th-radius-card: 1.125rem;
+  --th-radius-full: 9999px;
+  --th-shadow-xs: 0 1px 2px 0 rgb(16 24 40 / 5%);
+  --th-shadow-sm: 0 2px 5px 0 rgb(16 24 40 / 6%);
+  --th-shadow-md: 0 8px 20px -8px rgb(16 24 40 / 12%);
+  --th-shadow-lg: 0 20px 40px -16px rgb(16 24 40 / 16%);
+}
+
+:root[data-theme-mode='dark'] {
+  color-scheme: dark;
+
+  --th-color-brand-50: #172554;
+  --th-color-brand-100: #1e3a8a;
+  --th-color-brand-500: #60a5fa;
+  --th-color-brand-600: #3b82f6;
+  --th-color-brand-700: #2563eb;
+  --th-color-brand-primary: #60a5fa;
+  --th-color-brand-primary-hover: #93c5fd;
+  --th-color-text-primary: #eef2f8;
+  --th-color-text-secondary: #c1ccdc;
+  --th-color-text-tertiary: #93a2b7;
+  --th-color-text-disabled: #637188;
+  --th-color-bg-page: #111827;
+  --th-color-bg-surface: #192334;
+  --th-color-bg-surface-hover: #202d40;
+  --th-color-bg-muted: #202d40;
+  --th-color-bg-brand-subtle: #1e3357;
+  --th-color-border-primary: #2d3a4d;
+  --th-color-border-strong: #3a4a60;
+  --th-color-border-brand: #365b8f;
+  --th-color-focus-ring: #60a5fa;
+  --th-color-positive: #4ade80;
+  --th-color-positive-subtle: #153528;
+  --th-color-negative: #fda29b;
+  --th-color-negative-subtle: #3a2226;
+  --th-color-warning: #f7c66a;
+  --th-color-warning-subtle: #3b3020;
+  --th-color-icon-mint-bg: #163d37;
+  --th-color-icon-mint: #69d6b7;
+  --th-color-icon-violet-bg: #30264f;
+  --th-color-icon-violet: #c0aaff;
+  --th-color-icon-amber-bg: #42351e;
+  --th-color-icon-amber: #f3c46b;
+  --th-color-icon-sky-bg: #1c354e;
+  --th-color-icon-sky: #8bc7ff;
+  --th-color-shadow: #000;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root[data-theme-mode='system'] {
+    color-scheme: dark;
+
+    --th-color-brand-50: #172554;
+    --th-color-brand-100: #1e3a8a;
+    --th-color-brand-500: #60a5fa;
+    --th-color-brand-600: #3b82f6;
+    --th-color-brand-700: #2563eb;
+    --th-color-brand-primary: #60a5fa;
+    --th-color-brand-primary-hover: #93c5fd;
+    --th-color-text-primary: #eef2f8;
+    --th-color-text-secondary: #c1ccdc;
+    --th-color-text-tertiary: #93a2b7;
+    --th-color-text-disabled: #637188;
+    --th-color-bg-page: #111827;
+    --th-color-bg-surface: #192334;
+    --th-color-bg-surface-hover: #202d40;
+    --th-color-bg-muted: #202d40;
+    --th-color-bg-brand-subtle: #1e3357;
+    --th-color-border-primary: #2d3a4d;
+    --th-color-border-strong: #3a4a60;
+    --th-color-border-brand: #365b8f;
+    --th-color-focus-ring: #60a5fa;
+    --th-color-positive: #4ade80;
+    --th-color-positive-subtle: #153528;
+    --th-color-negative: #fda29b;
+    --th-color-negative-subtle: #3a2226;
+    --th-color-warning: #f7c66a;
+    --th-color-warning-subtle: #3b3020;
+    --th-color-icon-mint-bg: #163d37;
+    --th-color-icon-mint: #69d6b7;
+    --th-color-icon-violet-bg: #30264f;
+    --th-color-icon-violet: #c0aaff;
+    --th-color-icon-amber-bg: #42351e;
+    --th-color-icon-amber: #f3c46b;
+    --th-color-icon-sky-bg: #1c354e;
+    --th-color-icon-sky: #8bc7ff;
+    --th-color-shadow: #000;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 20rem;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 20rem;
+  min-height: 100vh;
+  margin: 0;
+  background: var(--th-color-bg-page);
+  color: var(--th-color-text-primary);
+  font-family: var(--th-font-family);
+  font-size: var(--th-font-size-sm);
+  line-height: var(--th-line-height-md);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizelegibility;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--th-color-focus-ring);
+  outline-offset: 2px;
+}
+
+::selection {
+  background: var(--th-color-brand-100);
+  color: var(--th-color-text-primary);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

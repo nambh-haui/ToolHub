@@ -1,0 +1,29 @@
+<article class="tool-card">
+  <div class="tool-card__heading">
+    <span
+      class="tool-card__icon"
+      [class.tool-card__icon--brand]="tool().tone === 'brand'"
+      [class.tool-card__icon--mint]="tool().tone === 'mint'"
+      [class.tool-card__icon--violet]="tool().tone === 'violet'"
+      [class.tool-card__icon--amber]="tool().tone === 'amber'"
+      [class.tool-card__icon--sky]="tool().tone === 'sky'"
+    >
+      <th-icon [name]="tool().icon" [size]="20" />
+    </span>
+    <span class="tool-card__category">{{ tool().category }}</span>
+  </div>
+
+  <div class="tool-card__body">
+    <h2>{{ tool().title }}</h2>
+    <p>{{ tool().description }}</p>
+  </div>
+
+  @if (tool().route; as route) {
+    <a class="tool-card__action" [routerLink]="route">
+      Mở công cụ
+      <th-icon name="arrow-up-right" [size]="16" />
+    </a>
+  } @else {
+    <span class="tool-card__coming-soon">Đang phát triển</span>
+  }
+</article>

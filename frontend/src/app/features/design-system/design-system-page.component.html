@@ -1,11 +1,10 @@
 <div class="design-page">
   <header class="design-heading">
     <div>
-      <p class="page-kicker">ToolHub foundations</p>
+      <p class="page-kicker">{{ 'DESIGN_SYSTEM.EYEBROW' | translate }}</p>
       <h1>Design System</h1>
       <p>
-        Thành phần và token dùng chung cho giao diện ToolHub. Trang này chỉ khả dụng trong môi
-        trường phát triển.
+        {{ 'DESIGN_SYSTEM.DESCRIPTION' | translate }}
       </p>
     </div>
     <th-theme-toggle />
@@ -14,10 +13,10 @@
   <section class="design-section" aria-labelledby="color-title">
     <div class="section-heading">
       <div>
-        <p class="section-kicker">01 · Foundations</p>
-        <h2 id="color-title">Màu sắc ngữ nghĩa</h2>
+        <p class="section-kicker">{{ 'DESIGN_SYSTEM.FOUNDATION_KICKER' | translate }}</p>
+        <h2 id="color-title">{{ 'DESIGN_SYSTEM.COLORS' | translate }}</h2>
       </div>
-      <span class="section-caption">Thay theme để xem token cập nhật</span>
+      <span class="section-caption">{{ 'DESIGN_SYSTEM.COLOR_HINT' | translate }}</span>
     </div>
     <div class="color-grid">
       @for (color of colors; track color.key) {
@@ -33,7 +32,7 @@
             [class.color-swatch__chip--warning]="color.key === 'warning'"
             [class.color-swatch__chip--focus]="color.key === 'focus'"
           ></span>
-          <span class="color-swatch__label">{{ color.label }}</span>
+          <span class="color-swatch__label">{{ color.labelKey | translate }}</span>
           <code>{{ color.token }}</code>
         </div>
       }
@@ -43,57 +42,63 @@
   <section class="design-section" aria-labelledby="type-title">
     <div class="section-heading">
       <div>
-        <p class="section-kicker">02 · Typography</p>
-        <h2 id="type-title">Kiểu chữ Inter</h2>
+        <p class="section-kicker">{{ 'DESIGN_SYSTEM.TYPOGRAPHY_KICKER' | translate }}</p>
+        <h2 id="type-title">{{ 'DESIGN_SYSTEM.TYPOGRAPHY' | translate }}</h2>
       </div>
     </div>
     <div class="type-specimens">
-      <p class="type-specimen type-specimen--display">Mọi thứ gọn trong một nơi.</p>
+      <p class="type-specimen type-specimen--display">
+        {{ 'DESIGN_SYSTEM.SAMPLE_DISPLAY' | translate }}
+      </p>
       <p class="type-specimen type-specimen--heading">Heading / 24</p>
-      <p class="type-specimen type-specimen--body">Body / 16 — Công cụ nhỏ, hữu ích mỗi ngày.</p>
-      <p class="type-specimen type-specimen--caption">Caption / 12 — Nội dung bổ trợ</p>
+      <p class="type-specimen type-specimen--body">
+        Body / 16 — {{ 'DESIGN_SYSTEM.SAMPLE_BODY' | translate }}
+      </p>
+      <p class="type-specimen type-specimen--caption">
+        Caption / 12 — {{ 'DESIGN_SYSTEM.SAMPLE_CAPTION' | translate }}
+      </p>
     </div>
   </section>
 
   <section class="design-section" aria-labelledby="button-title">
     <div class="section-heading">
       <div>
-        <p class="section-kicker">03 · Components</p>
-        <h2 id="button-title">Button & controls</h2>
+        <p class="section-kicker">{{ 'DESIGN_SYSTEM.COMPONENTS_KICKER' | translate }}</p>
+        <h2 id="button-title">{{ 'DESIGN_SYSTEM.COMPONENTS' | translate }}</h2>
       </div>
     </div>
     <div class="component-demo">
       <div class="component-demo__row">
         <th-button>
           <th-icon name="sparkles" [size]="16" />
-          Primary
+          {{ 'DESIGN_SYSTEM.PRIMARY' | translate }}
         </th-button>
-        <th-button variant="secondary">Secondary</th-button>
+        <th-button variant="secondary">{{ 'DESIGN_SYSTEM.SECONDARY' | translate }}</th-button>
         <th-button variant="ghost">Ghost</th-button>
-        <th-button disabled>Disabled</th-button>
+        <th-button disabled>{{ 'DESIGN_SYSTEM.DISABLED' | translate }}</th-button>
         <th-theme-toggle />
       </div>
       <div class="component-demo__row component-demo__row--fields">
         <label class="demo-field">
-          <span>Text input</span>
-          <input type="text" placeholder="Nhập nội dung..." />
+          <span>{{ 'DESIGN_SYSTEM.TEXT_INPUT' | translate }}</span>
+          <input type="text" [placeholder]="'DESIGN_SYSTEM.TEXT_INPUT' | translate" />
         </label>
         <label class="demo-field">
-          <span>Select</span>
+          <span>{{ 'DESIGN_SYSTEM.SELECT' | translate }}</span>
           <select>
-            <option>Chọn danh mục</option>
-            <option>Công cụ lập trình</option>
+            <option>{{ 'DESIGN_SYSTEM.CHOOSE_CATEGORY' | translate }}</option>
+            <option>{{ 'CATEGORIES.DEVELOPER' | translate }}</option>
           </select>
         </label>
       </div>
       <div class="alert-examples">
         <p class="demo-alert demo-alert--positive">
           <th-icon name="check" [size]="17" />
-          Thao tác đã hoàn tất.
+          {{ 'DESIGN_SYSTEM.ACTION_COMPLETE' | translate }}
         </p>
         <p class="demo-alert demo-alert--warning">
           <th-icon name="circle-dollar-sign" [size]="17" />
-          Đây là trạng thái cảnh báo.
+          {{ 'DESIGN_SYSTEM.WARNING' | translate }}
         </p>
       </div>
     </div>
@@ -102,8 +107,8 @@
   <section class="design-section" aria-labelledby="card-title">
     <div class="section-heading">
       <div>
-        <p class="section-kicker">04 · Patterns</p>
-        <h2 id="card-title">Tool card</h2>
+        <p class="section-kicker">{{ 'DESIGN_SYSTEM.PATTERNS_KICKER' | translate }}</p>
+        <h2 id="card-title">{{ 'DESIGN_SYSTEM.PATTERNS' | translate }}</h2>
       </div>
     </div>
     <div class="card-example">

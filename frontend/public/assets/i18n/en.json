@@ -1,0 +1,264 @@
+{
+  "COMMON": {
+    "SKIP_TO_CONTENT": "Skip to content",
+    "HOME": "Home",
+    "TOOLS": "Tools",
+    "CATEGORIES": "Tool categories",
+    "ABOUT": "About",
+    "EXPLORE": "Explore",
+    "SEARCH": "Search tools",
+    "SEARCH_PLACEHOLDER": "Search tools...",
+    "CLEAR_SEARCH": "Clear search",
+    "ALL": "All",
+    "OPEN_TOOL": "Open tool",
+    "COMING_SOON": "Coming soon",
+    "BREADCRUMB": "Breadcrumb",
+    "LANGUAGE": "Language",
+    "SWITCH_LANGUAGE": "Switch to Vietnamese",
+    "PRIMARY_NAVIGATION": "Primary navigation",
+    "MOBILE_NAVIGATION": "Mobile navigation",
+    "OPEN_MENU": "Open menu",
+    "CLOSE_MENU": "Close menu",
+    "THEME": {
+      "CHANGE": "Theme: {{mode}}. Click to change.",
+      "MODE": {
+        "LIGHT": "light",
+        "DARK": "dark",
+        "SYSTEM": "system"
+      }
+    },
+    "FOOTER": {
+      "TAGLINE": "Small tools to make everyday work a little easier.",
+      "LINKS": "Links",
+      "PRIVACY": "Privacy",
+      "TERMS": "Terms",
+      "CONTACT": "Contact",
+      "COPYRIGHT": "© {{year}} ToolHub. Made to be useful every day."
+    }
+  },
+  "SEO": {
+    "HOME": {
+      "TITLE": "ToolHub — Free Online Tools",
+      "DESCRIPTION": "ToolHub — a collection of fast, private, and free online tools."
+    },
+    "JSON": {
+      "TITLE": "JSON Formatter — ToolHub",
+      "DESCRIPTION": "Format, validate, and minify JSON in your browser with ToolHub."
+    },
+    "PRIVACY": {
+      "TITLE": "Privacy Policy — ToolHub",
+      "DESCRIPTION": "Learn how ToolHub handles data and protects your privacy."
+    },
+    "TERMS": {
+      "TITLE": "Terms of Use — ToolHub",
+      "DESCRIPTION": "Terms for using ToolHub online tools."
+    },
+    "CONTACT": {
+      "TITLE": "Contact — ToolHub",
+      "DESCRIPTION": "Contact ToolHub or share your feedback."
+    },
+    "NOT_FOUND": {
+      "TITLE": "Page Not Found — ToolHub",
+      "DESCRIPTION": "The page you are looking for does not exist or has moved."
+    },
+    "DESIGN_SYSTEM": {
+      "TITLE": "Design System — ToolHub",
+      "DESCRIPTION": "ToolHub component library and design tokens."
+    }
+  },
+  "HOME": {
+    "EYEBROW": "Online tools for everyday work",
+    "TITLE": "All the tools you need,",
+    "TITLE_ACCENT": "together in one place.",
+    "INTRO": "Small, fast, and easy-to-use utilities that help you get things done right in your browser.",
+    "PRIVACY_NOTE": "JSON Formatter processes your data right on your device.",
+    "EXPLORE": "Explore ToolHub",
+    "FEATURED": "Featured tools",
+    "TOOL_COUNT": "{{count}} tools",
+    "FILTER_LABEL": "Filter by category",
+    "NO_RESULTS": "No matching tools found",
+    "NO_RESULTS_HINT": "Try another search or clear the filters to see all tools.",
+    "CLEAR_FILTERS": "Clear filters"
+  },
+  "CATEGORIES": {
+    "DEVELOPER": "Developer",
+    "IMAGE": "Image tools",
+    "QR": "QR & Barcode"
+  },
+  "TOOLS": {
+    "JSON": {
+      "TITLE": "JSON Formatter",
+      "DESCRIPTION": "Format, validate, and minify JSON right in your browser.",
+      "CATEGORY": "Developer tools"
+    },
+    "BASE64": {
+      "TITLE": "Base64 Encode / Decode",
+      "DESCRIPTION": "Encode and decode Base64 text with Unicode support.",
+      "CATEGORY": "Developer tools"
+    },
+    "QR": {
+      "TITLE": "QR Code Generator",
+      "DESCRIPTION": "Create QR codes from a URL or text to share with others.",
+      "CATEGORY": "QR & Barcode"
+    },
+    "COMPRESS": {
+      "TITLE": "Image Compressor",
+      "DESCRIPTION": "Reduce image file size while maintaining visual quality.",
+      "CATEGORY": "Image tools"
+    },
+    "REGEX": {
+      "TITLE": "Regex Tester",
+      "DESCRIPTION": "Test regular expressions against your sample text.",
+      "CATEGORY": "Developer tools"
+    },
+    "RESIZE": {
+      "TITLE": "Image Resizer",
+      "DESCRIPTION": "Resize images to your desired width and height.",
+      "CATEGORY": "Image tools"
+    },
+    "CONVERT": {
+      "TITLE": "Image Converter",
+      "DESCRIPTION": "Convert between popular image formats.",
+      "CATEGORY": "Image tools"
+    }
+  },
+  "JSON": {
+    "TOOL_CATEGORY": "Developer tools",
+    "DESCRIPTION": "Format, validate, or minify JSON right in your browser.",
+    "FORMATTER_LABEL": "JSON formatter",
+    "INDENT": "Indent",
+    "SPACES": "{{count}} spaces",
+    "CLEAR": "Clear",
+    "MINIFY": "Minify",
+    "FORMAT": "Format",
+    "INPUT": "Input JSON",
+    "OUTPUT": "Result",
+    "COPY": "Copy",
+    "COPIED": "Copied",
+    "COPY_ARIA": "Copy JSON",
+    "COPIED_ARIA": "JSON copied",
+    "COPY_ERROR": "Could not copy. You can select and copy it manually.",
+    "INVALID": "Invalid JSON",
+    "LINE_COLUMN": "Line {{line}}, column {{column}}",
+    "PLACEHOLDER": "Your formatted JSON will appear here.",
+    "PRIVACY": "Data is processed on your device and is never uploaded.",
+    "HOW_TITLE": "How to use",
+    "HOW_DESCRIPTION": "Paste JSON into the input, choose an indentation size, then click “Format”.",
+    "EMPTY_ERROR": "Enter JSON to get started.",
+    "INVALID_ERROR": "Check the brackets, commas, and quotation marks in your JSON, then try again."
+  },
+  "POLICY": {
+    "PRIVACY": {
+      "EYEBROW": "ToolHub · Privacy",
+      "TITLE": "Privacy Policy",
+      "INTRODUCTION": "ToolHub is currently an MVP. This policy explains how the current version handles data.",
+      "SECTIONS": [
+        {
+          "HEADING": "Data you enter",
+          "PARAGRAPHS": [
+            "The JSON Formatter processes content entirely in your browser. ToolHub does not send or store your JSON on a server.",
+            "Tools that have not launched are marked “Coming soon” and do not accept input."
+          ]
+        },
+        {
+          "HEADING": "Display preferences",
+          "PARAGRAPHS": [
+            "Your theme and language preferences are stored locally in your browser under the th.theme.mode and th.locale keys. These are the only preferences stored in the current version."
+          ]
+        },
+        {
+          "HEADING": "Analytics and cookies",
+          "PARAGRAPHS": [
+            "The MVP does not currently use analytics, advertising, accounts, or tracking cookies."
+          ]
+        },
+        {
+          "HEADING": "Contact",
+          "PARAGRAPHS": [
+            "Official contact details will be added before the website is widely released."
+          ]
+        }
+      ]
+    },
+    "TERMS": {
+      "EYEBROW": "ToolHub · Terms",
+      "TITLE": "Terms of Use",
+      "INTRODUCTION": "By using ToolHub, you agree to the basic principles below.",
+      "SECTIONS": [
+        {
+          "HEADING": "Using the tools",
+          "PARAGRAPHS": [
+            "You are responsible for the data you enter and the results produced by a tool. Check results before using them for important work.",
+            "Do not use ToolHub for unlawful purposes or to violate another person's rights."
+          ]
+        },
+        {
+          "HEADING": "Availability",
+          "PARAGRAPHS": [
+            "ToolHub is under development. Tools may be updated, suspended, or changed without a guarantee of uninterrupted service.",
+            "Tools marked “Coming soon” are not yet ready to use."
+          ]
+        },
+        {
+          "HEADING": "Contact",
+          "PARAGRAPHS": [
+            "Official contact details will be added before the website is widely released."
+          ]
+        }
+      ]
+    },
+    "CONTACT": {
+      "EYEBROW": "ToolHub · Contact",
+      "TITLE": "Contact",
+      "INTRODUCTION": "ToolHub is in its initial development stage. Official contact channels will be added once launch details are finalized.",
+      "SECTIONS": [
+        {
+          "HEADING": "Tool feedback",
+          "PARAGRAPHS": [
+            "Tools in development will be added over time. Support contact details will appear here before the website is widely released."
+          ]
+        }
+      ]
+    }
+  },
+  "NOT_FOUND": {
+    "CODE": "404 · Page not found",
+    "TITLE": "Looks like you took a wrong turn.",
+    "DESCRIPTION": "This URL does not exist or may have changed.",
+    "HOME": "Back to home"
+  },
+  "DESIGN_SYSTEM": {
+    "EYEBROW": "ToolHub foundations",
+    "FOUNDATION_KICKER": "01 · Foundations",
+    "TYPOGRAPHY_KICKER": "02 · Typography",
+    "COMPONENTS_KICKER": "03 · Components",
+    "PATTERNS_KICKER": "04 · Patterns",
+    "DESCRIPTION": "Shared components and tokens for the ToolHub interface. This page is only available in development.",
+    "SWATCHES": {
+      "BRAND": "Brand",
+      "TEXT": "Primary text",
+      "SURFACE": "Surface",
+      "BORDER": "Border",
+      "POSITIVE": "Positive",
+      "NEGATIVE": "Negative",
+      "WARNING": "Warning",
+      "FOCUS": "Focus ring"
+    },
+    "COLORS": "Semantic colors",
+    "COLOR_HINT": "Change the theme to see the tokens update",
+    "TYPOGRAPHY": "Inter typography",
+    "COMPONENTS": "Buttons & controls",
+    "PATTERNS": "Tool card",
+    "SAMPLE_DISPLAY": "Everything in one place.",
+    "SAMPLE_BODY": "Small tools, useful every day.",
+    "SAMPLE_CAPTION": "Supporting content",
+    "TEXT_INPUT": "Text input",
+    "SELECT": "Select",
+    "CHOOSE_CATEGORY": "Choose a category",
+    "ACTION_COMPLETE": "Action completed.",
+    "WARNING": "This is a warning state.",
+    "PRIMARY": "Primary",
+    "SECONDARY": "Secondary",
+    "DISABLED": "Disabled"
+  }
+}

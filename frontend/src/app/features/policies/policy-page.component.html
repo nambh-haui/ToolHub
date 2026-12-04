@@ -1,22 +1,27 @@
 <article class="policy-page">
-  <nav class="breadcrumbs" aria-label="Đường dẫn">
-    <a routerLink="/">Trang chủ</a>
+  <nav class="breadcrumbs" [attr.aria-label]="'COMMON.BREADCRUMB' | translate">
+    <a routerLink="/">{{ 'COMMON.HOME' | translate }}</a>
     <th-icon name="arrow-right" [size]="14" />
-    <span>{{ content.title }}</span>
+    <span>{{ 'POLICY.' + policy + '.TITLE' | translate }}</span>
   </nav>
 
   <header class="policy-heading">
-    <p class="page-kicker">{{ content.eyebrow }}</p>
-    <h1>{{ content.title }}</h1>
-    <p>{{ content.introduction }}</p>
+    <p class="page-kicker">{{ 'POLICY.' + policy + '.EYEBROW' | translate }}</p>
+    <h1>{{ 'POLICY.' + policy + '.TITLE' | translate }}</h1>
+    <p>{{ 'POLICY.' + policy + '.INTRODUCTION' | translate }}</p>
   </header>
 
   <div class="policy-sections">
-    @for (section of content.sections; track section.heading) {
+    @for (section of sections; track $index; let sectionIndex = $index) {
       <section>
-        <h2>{{ section.heading }}</h2>
-        @for (paragraph of section.paragraphs; track paragraph) {
-          <p>{{ paragraph }}</p>
+        <h2>{{ 'POLICY.' + policy + '.SECTIONS.' + sectionIndex + '.HEADING' | translate }}</h2>
+        @for (paragraphIndex of section.paragraphs; track paragraphIndex) {
+          <p>
+            {{
+              'POLICY.' + policy + '.SECTIONS.' + sectionIndex + '.PARAGRAPHS.' + paragraphIndex
+                | translate
+            }}
+          </p>
         }
       </section>
     }

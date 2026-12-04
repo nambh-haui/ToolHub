@@ -2,26 +2,34 @@
   <section class="home-intro" aria-labelledby="home-title">
     <div class="intro-eyebrow">
       <th-icon name="sparkles" [size]="15" />
-      Công cụ trực tuyến cho công việc mỗi ngày
+      {{ 'HOME.EYEBROW' | translate }}
     </div>
-    <h1 id="home-title">Mọi công cụ bạn cần,<br /><span>gọn trong một nơi.</span></h1>
-    <p>Những tiện ích nhỏ, nhanh và dễ dùng — giúp bạn xử lý công việc ngay trên trình duyệt.</p>
+    <h1 id="home-title">
+      {{ 'HOME.TITLE' | translate }}<br /><span>{{ 'HOME.TITLE_ACCENT' | translate }}</span>
+    </h1>
+    <p>{{ 'HOME.INTRO' | translate }}</p>
     <div class="privacy-note">
       <th-icon name="shield-check" [size]="16" />
-      <span>JSON Formatter xử lý dữ liệu ngay trên thiết bị của bạn.</span>
+      <span>{{ 'HOME.PRIVACY_NOTE' | translate }}</span>
     </div>
   </section>
 
   <section class="tools-section" id="tools" aria-labelledby="tools-title">
     <div class="tools-heading">
       <div>
-        <p class="section-kicker">Khám phá ToolHub</p>
-        <h2 id="tools-title">Công cụ nổi bật</h2>
+        <p class="section-kicker">{{ 'HOME.EXPLORE' | translate }}</p>
+        <h2 id="tools-title">{{ 'HOME.FEATURED' | translate }}</h2>
       </div>
-      <span class="tool-count">{{ filteredTools().length }} công cụ</span>
+      <span class="tool-count">{{
+        'HOME.TOOL_COUNT' | translate: { count: filteredTools().length }
+      }}</span>
     </div>
 
-    <nav class="category-filters" id="categories" aria-label="Lọc theo danh mục">
+    <nav
+      class="category-filters"
+      id="categories"
+      [attr.aria-label]="'HOME.FILTER_LABEL' | translate"
+    >
       @for (category of categories; track category.value) {
         <button
           type="button"
@@ -30,7 +38,7 @@
           [attr.aria-pressed]="activeCategory() === category.value"
           (click)="activeCategory.set(category.value)"
         >
-          {{ category.label }}
+          {{ category.labelKey | translate }}
         </button>
       }
     </nav>
@@ -44,14 +52,14 @@
     } @else {
       <div class="empty-state" role="status">
         <span class="empty-state__icon"><th-icon name="search" [size]="22" /></span>
-        <h3>Chưa tìm thấy công cụ phù hợp</h3>
-        <p>Thử từ khóa khác hoặc xóa bộ lọc để xem toàn bộ công cụ.</p>
+        <h3>{{ 'HOME.NO_RESULTS' | translate }}</h3>
+        <p>{{ 'HOME.NO_RESULTS_HINT' | translate }}</p>
         <button
           type="button"
           class="clear-filters"
           (click)="search.clear(); activeCategory.set('all')"
         >
-          Xóa bộ lọc
+          {{ 'HOME.CLEAR_FILTERS' | translate }}
         </button>
       </div>
     }

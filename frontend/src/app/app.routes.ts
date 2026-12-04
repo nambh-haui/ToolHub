@@ -4,7 +4,7 @@ import { Routes } from '@angular/router';
 export const routes: Routes = [
   {
     path: '',
-    title: 'ToolHub — Công cụ trực tuyến miễn phí',
+    data: { seoTitle: 'SEO.HOME.TITLE', seoDescription: 'SEO.HOME.DESCRIPTION' },
     loadComponent: () =>
       import('./features/home/home-page.component').then(
         (component) => component.HomePageComponent,
@@ -12,7 +12,7 @@ export const routes: Routes = [
   },
   {
     path: 'tools/json-formatter',
-    title: 'JSON Formatter — ToolHub',
+    data: { seoTitle: 'SEO.JSON.TITLE', seoDescription: 'SEO.JSON.DESCRIPTION' },
     loadComponent: () =>
       import('./features/json-formatter/json-formatter-page.component').then(
         (component) => component.JsonFormatterPageComponent,
@@ -21,7 +21,10 @@ export const routes: Routes = [
   {
     path: 'design-system',
     canMatch: [() => isDevMode()],
-    title: 'Design System — ToolHub',
+    data: {
+      seoTitle: 'SEO.DESIGN_SYSTEM.TITLE',
+      seoDescription: 'SEO.DESIGN_SYSTEM.DESCRIPTION',
+    },
     loadComponent: () =>
       import('./features/design-system/design-system-page.component').then(
         (component) => component.DesignSystemPageComponent,
@@ -29,34 +32,43 @@ export const routes: Routes = [
   },
   {
     path: 'privacy',
-    title: 'Quyền riêng tư — ToolHub',
+    data: {
+      seoTitle: 'SEO.PRIVACY.TITLE',
+      seoDescription: 'SEO.PRIVACY.DESCRIPTION',
+      policy: 'privacy',
+    },
     loadComponent: () =>
       import('./features/policies/policy-page.component').then(
         (component) => component.PolicyPageComponent,
       ),
-    data: { policy: 'privacy' },
   },
   {
     path: 'terms',
-    title: 'Điều khoản sử dụng — ToolHub',
+    data: {
+      seoTitle: 'SEO.TERMS.TITLE',
+      seoDescription: 'SEO.TERMS.DESCRIPTION',
+      policy: 'terms',
+    },
     loadComponent: () =>
       import('./features/policies/policy-page.component').then(
         (component) => component.PolicyPageComponent,
       ),
-    data: { policy: 'terms' },
   },
   {
     path: 'contact',
-    title: 'Liên hệ — ToolHub',
+    data: {
+      seoTitle: 'SEO.CONTACT.TITLE',
+      seoDescription: 'SEO.CONTACT.DESCRIPTION',
+      policy: 'contact',
+    },
     loadComponent: () =>
       import('./features/policies/policy-page.component').then(
         (component) => component.PolicyPageComponent,
       ),
-    data: { policy: 'contact' },
   },
   {
     path: '**',
-    title: 'Không tìm thấy trang — ToolHub',
+    data: { seoTitle: 'SEO.NOT_FOUND.TITLE', seoDescription: 'SEO.NOT_FOUND.DESCRIPTION' },
     loadComponent: () =>
       import('./features/not-found/not-found-page.component').then(
         (component) => component.NotFoundPageComponent,

@@ -5,6 +5,7 @@ export interface JsonFormatSuccess {
 
 export interface JsonFormatFailure {
   readonly success: false;
+  readonly kind: 'empty' | 'invalid';
   readonly message: string;
   readonly line?: number;
   readonly column?: number;
@@ -16,6 +17,7 @@ export function formatJson(source: string, indent: number, compact = false): Jso
   if (!source.trim()) {
     return {
       success: false,
+      kind: 'empty',
       message: 'Hãy nhập JSON để bắt đầu.',
     };
   }
@@ -38,6 +40,7 @@ export function formatJson(source: string, indent: number, compact = false): Jso
 
       return {
         success: false,
+        kind: 'invalid',
         message: detail,
         line,
         column: offset - lastLineBreak,
@@ -46,6 +49,7 @@ export function formatJson(source: string, indent: number, compact = false): Jso
 
     return {
       success: false,
+      kind: 'invalid',
       message: detail,
     };
   }

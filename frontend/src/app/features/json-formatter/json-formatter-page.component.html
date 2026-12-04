@@ -1,6 +1,6 @@
 <div class="json-page">
-  <nav class="breadcrumbs" aria-label="Đường dẫn">
-    <a routerLink="/">Trang chủ</a>
+  <nav class="breadcrumbs" [attr.aria-label]="'COMMON.BREADCRUMB' | translate">
+    <a routerLink="/">{{ 'COMMON.HOME' | translate }}</a>
     <th-icon name="arrow-right" [size]="14" />
     <span>JSON Formatter</span>
   </nav>
@@ -8,36 +8,40 @@
   <header class="tool-header">
     <span class="tool-header__icon"><th-icon name="braces" [size]="24" /></span>
     <div>
-      <p class="tool-kicker">Công cụ lập trình</p>
+      <p class="tool-kicker">{{ 'JSON.TOOL_CATEGORY' | translate }}</p>
       <h1>JSON Formatter</h1>
       <p class="tool-description">
-        Định dạng, kiểm tra cú pháp hoặc làm gọn JSON ngay trong trình duyệt.
+        {{ 'JSON.DESCRIPTION' | translate }}
       </p>
     </div>
   </header>
 
-  <section class="formatter" aria-label="Trình định dạng JSON">
+  <section class="formatter" [attr.aria-label]="'JSON.FORMATTER_LABEL' | translate">
     <div class="formatter__toolbar">
       <div class="indent-control">
-        <label for="json-indent">Thụt lề</label>
+        <label for="json-indent">{{ 'JSON.INDENT' | translate }}</label>
         <select id="json-indent" [value]="indent()" (change)="updateIndent($event)">
-          <option value="2">2 khoảng trắng</option>
-          <option value="4">4 khoảng trắng</option>
+          <option value="2">{{ 'JSON.SPACES' | translate: { count: 2 } }}</option>
+          <option value="4">{{ 'JSON.SPACES' | translate: { count: 4 } }}</option>
         </select>
       </div>
       <div class="toolbar-actions">
-        <th-button variant="ghost" size="sm" (click)="clear()">Xóa</th-button>
-        <th-button variant="secondary" size="sm" (click)="format(true)"> Làm gọn </th-button>
+        <th-button variant="ghost" size="sm" (click)="clear()">{{
+          'JSON.CLEAR' | translate
+        }}</th-button>
+        <th-button variant="secondary" size="sm" (click)="format(true)">{{
+          'JSON.MINIFY' | translate
+        }}</th-button>
         <th-button size="sm" (click)="format()">
           <th-icon name="wand" [size]="16" />
-          Định dạng
+          {{ 'JSON.FORMAT' | translate }}
         </th-button>
       </div>
     </div>
 
     <div class="formatter__panels">
       <div class="editor-panel">
-        <label class="panel-label" for="json-source">JSON đầu vào</label>
+        <label class="panel-label" for="json-source">{{ 'JSON.INPUT' | translate }}</label>
         <textarea
           id="json-source"
           spellcheck="false"
@@ -51,35 +55,45 @@
 
       <div class="editor-panel editor-panel--output">
         <div class="panel-label-row">
-          <label class="panel-label" for="json-output">Kết quả</label>
+          <label class="panel-label" for="json-output">{{ 'JSON.OUTPUT' | translate }}</label>
           @if (result()) {
             <button
               class="copy-button"
               type="button"
-              [attr.aria-label]="copied() ? 'Đã sao chép JSON' : 'Sao chép JSON'"
+              [attr.aria-label]="
+                copied() ? ('JSON.COPIED_ARIA' | translate) : ('JSON.COPY_ARIA' | translate)
+              "
               (click)="copyResult()"
             >
               <th-icon [name]="copied() ? 'check' : 'copy'" [size]="15" />
-              {{ copied() ? 'Đã sao chép' : 'Sao chép' }}
+              {{ copied() ? ('JSON.COPIED' | translate) : ('JSON.COPY' | translate) }}
             </button>
           }
         </div>
-        @if (copyError(); as message) {
-          <p class="copy-error" role="alert">{{ message }}</p>
+        @if (copyError()) {
+          <p class="copy-error" role="alert">{{ 'JSON.COPY_ERROR' | translate }}</p>
         }
         @if (error(); as parseError) {
           <div class="parse-error" role="alert">
-            <strong>JSON không hợp lệ</strong>
-            <p>{{ parseError.message }}</p>
+            <strong>{{ 'JSON.INVALID' | translate }}</strong>
+            <p>
+              {{
+                parseError.kind === 'empty'
+                  ? ('JSON.EMPTY_ERROR' | translate)
+                  : ('JSON.INVALID_ERROR' | translate)
+              }}
+            </p>
             @if (parseError.line && parseError.column) {
-              <span>Dòng {{ parseError.line }}, cột {{ parseError.column }}</span>
+              <span>{{
+                'JSON.LINE_COLUMN' | translate: { line: parseError.line, column: parseError.column }
+              }}</span>
             }
           </div>
         } @else if (result()) {
           <pre id="json-output"><code>{{ result() }}</code></pre>
         } @else {
           <div class="output-placeholder">
-            Kết quả sẽ xuất hiện ở đây sau khi bạn định dạng JSON.
+            {{ 'JSON.PLACEHOLDER' | translate }}
           </div>
         }
       </div>
@@ -87,12 +101,12 @@
 
     <div class="privacy-hint" id="privacy-hint">
       <th-icon name="shield-check" [size]="16" />
-      <span>Dữ liệu được xử lý ngay trên thiết bị, không tải lên máy chủ.</span>
+      <span>{{ 'JSON.PRIVACY' | translate }}</span>
     </div>
   </section>
 
   <section class="how-it-works" aria-labelledby="how-title">
-    <h2 id="how-title">Cách sử dụng</h2>
-    <p>Dán JSON vào khung đầu vào, chọn kiểu thụt lề rồi nhấn “Định dạng”.</p>
+    <h2 id="how-title">{{ 'JSON.HOW_TITLE' | translate }}</h2>
+    <p>{{ 'JSON.HOW_DESCRIPTION' | translate }}</p>
   </section>
 </div>

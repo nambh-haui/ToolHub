@@ -1,0 +1,264 @@
+{
+  "COMMON": {
+    "SKIP_TO_CONTENT": "Bỏ qua điều hướng",
+    "HOME": "Trang chủ",
+    "TOOLS": "Công cụ",
+    "CATEGORIES": "Danh mục công cụ",
+    "ABOUT": "Giới thiệu",
+    "EXPLORE": "Khám phá",
+    "SEARCH": "Tìm công cụ",
+    "SEARCH_PLACEHOLDER": "Tìm công cụ...",
+    "CLEAR_SEARCH": "Xóa nội dung tìm kiếm",
+    "ALL": "Tất cả",
+    "OPEN_TOOL": "Mở công cụ",
+    "COMING_SOON": "Đang phát triển",
+    "BREADCRUMB": "Đường dẫn",
+    "LANGUAGE": "Ngôn ngữ",
+    "SWITCH_LANGUAGE": "Chuyển sang tiếng Anh",
+    "PRIMARY_NAVIGATION": "Điều hướng chính",
+    "MOBILE_NAVIGATION": "Điều hướng di động",
+    "OPEN_MENU": "Mở menu",
+    "CLOSE_MENU": "Đóng menu",
+    "THEME": {
+      "CHANGE": "Giao diện: {{mode}}. Bấm để thay đổi.",
+      "MODE": {
+        "LIGHT": "sáng",
+        "DARK": "tối",
+        "SYSTEM": "theo thiết bị"
+      }
+    },
+    "FOOTER": {
+      "TAGLINE": "Công cụ nhỏ, giúp công việc hằng ngày nhẹ nhàng hơn.",
+      "LINKS": "Liên kết",
+      "PRIVACY": "Quyền riêng tư",
+      "TERMS": "Điều khoản",
+      "CONTACT": "Liên hệ",
+      "COPYRIGHT": "© {{year}} ToolHub. Được tạo để hữu ích mỗi ngày."
+    }
+  },
+  "SEO": {
+    "HOME": {
+      "TITLE": "ToolHub — Công cụ trực tuyến miễn phí",
+      "DESCRIPTION": "ToolHub — bộ công cụ trực tuyến miễn phí, nhanh chóng và riêng tư."
+    },
+    "JSON": {
+      "TITLE": "JSON Formatter — ToolHub",
+      "DESCRIPTION": "Định dạng, kiểm tra và làm gọn JSON ngay trên trình duyệt với ToolHub."
+    },
+    "PRIVACY": {
+      "TITLE": "Quyền riêng tư — ToolHub",
+      "DESCRIPTION": "Tìm hiểu cách ToolHub xử lý dữ liệu và bảo vệ quyền riêng tư của bạn."
+    },
+    "TERMS": {
+      "TITLE": "Điều khoản sử dụng — ToolHub",
+      "DESCRIPTION": "Điều khoản sử dụng các công cụ trực tuyến của ToolHub."
+    },
+    "CONTACT": {
+      "TITLE": "Liên hệ — ToolHub",
+      "DESCRIPTION": "Thông tin liên hệ và góp ý cho ToolHub."
+    },
+    "NOT_FOUND": {
+      "TITLE": "Không tìm thấy trang — ToolHub",
+      "DESCRIPTION": "Trang bạn đang tìm không tồn tại hoặc đã được thay đổi."
+    },
+    "DESIGN_SYSTEM": {
+      "TITLE": "Design System — ToolHub",
+      "DESCRIPTION": "Thư viện thành phần và design token của ToolHub."
+    }
+  },
+  "HOME": {
+    "EYEBROW": "Công cụ trực tuyến cho công việc mỗi ngày",
+    "TITLE": "Mọi công cụ bạn cần,",
+    "TITLE_ACCENT": "gọn trong một nơi.",
+    "INTRO": "Những tiện ích nhỏ, nhanh và dễ dùng — giúp bạn xử lý công việc ngay trên trình duyệt.",
+    "PRIVACY_NOTE": "JSON Formatter xử lý dữ liệu ngay trên thiết bị của bạn.",
+    "EXPLORE": "Khám phá ToolHub",
+    "FEATURED": "Công cụ nổi bật",
+    "TOOL_COUNT": "{{count}} công cụ",
+    "FILTER_LABEL": "Lọc theo danh mục",
+    "NO_RESULTS": "Chưa tìm thấy công cụ phù hợp",
+    "NO_RESULTS_HINT": "Thử từ khóa khác hoặc xóa bộ lọc để xem toàn bộ công cụ.",
+    "CLEAR_FILTERS": "Xóa bộ lọc"
+  },
+  "CATEGORIES": {
+    "DEVELOPER": "Lập trình",
+    "IMAGE": "Công cụ ảnh",
+    "QR": "QR & Barcode"
+  },
+  "TOOLS": {
+    "JSON": {
+      "TITLE": "JSON Formatter",
+      "DESCRIPTION": "Định dạng, kiểm tra và làm gọn JSON ngay trên trình duyệt.",
+      "CATEGORY": "Công cụ lập trình"
+    },
+    "BASE64": {
+      "TITLE": "Base64 Encode / Decode",
+      "DESCRIPTION": "Mã hóa và giải mã văn bản Base64 với hỗ trợ Unicode.",
+      "CATEGORY": "Công cụ lập trình"
+    },
+    "QR": {
+      "TITLE": "Tạo mã QR",
+      "DESCRIPTION": "Tạo mã QR từ đường dẫn hoặc văn bản để chia sẻ dễ dàng.",
+      "CATEGORY": "QR & Barcode"
+    },
+    "COMPRESS": {
+      "TITLE": "Nén ảnh",
+      "DESCRIPTION": "Giảm dung lượng ảnh trong khi vẫn giữ chất lượng hiển thị.",
+      "CATEGORY": "Công cụ ảnh"
+    },
+    "REGEX": {
+      "TITLE": "Regex Tester",
+      "DESCRIPTION": "Thử biểu thức chính quy trên văn bản mẫu của bạn.",
+      "CATEGORY": "Công cụ lập trình"
+    },
+    "RESIZE": {
+      "TITLE": "Resize ảnh",
+      "DESCRIPTION": "Thay đổi kích thước ảnh theo chiều rộng và chiều cao mong muốn.",
+      "CATEGORY": "Công cụ ảnh"
+    },
+    "CONVERT": {
+      "TITLE": "Chuyển định dạng ảnh",
+      "DESCRIPTION": "Chuyển đổi giữa các định dạng ảnh phổ biến.",
+      "CATEGORY": "Công cụ ảnh"
+    }
+  },
+  "JSON": {
+    "TOOL_CATEGORY": "Công cụ lập trình",
+    "DESCRIPTION": "Định dạng, kiểm tra cú pháp hoặc làm gọn JSON ngay trong trình duyệt.",
+    "FORMATTER_LABEL": "Trình định dạng JSON",
+    "INDENT": "Thụt lề",
+    "SPACES": "{{count}} khoảng trắng",
+    "CLEAR": "Xóa",
+    "MINIFY": "Làm gọn",
+    "FORMAT": "Định dạng",
+    "INPUT": "JSON đầu vào",
+    "OUTPUT": "Kết quả",
+    "COPY": "Sao chép",
+    "COPIED": "Đã sao chép",
+    "COPY_ARIA": "Sao chép JSON",
+    "COPIED_ARIA": "Đã sao chép JSON",
+    "COPY_ERROR": "Không thể sao chép. Bạn có thể chọn và sao chép thủ công.",
+    "INVALID": "JSON không hợp lệ",
+    "LINE_COLUMN": "Dòng {{line}}, cột {{column}}",
+    "PLACEHOLDER": "Kết quả sẽ xuất hiện ở đây sau khi bạn định dạng JSON.",
+    "PRIVACY": "Dữ liệu được xử lý ngay trên thiết bị, không tải lên máy chủ.",
+    "HOW_TITLE": "Cách sử dụng",
+    "HOW_DESCRIPTION": "Dán JSON vào khung đầu vào, chọn kiểu thụt lề rồi nhấn “Định dạng”.",
+    "EMPTY_ERROR": "Hãy nhập JSON để bắt đầu.",
+    "INVALID_ERROR": "Hãy kiểm tra dấu ngoặc, dấu phẩy và dấu nháy trong JSON rồi thử lại."
+  },
+  "POLICY": {
+    "PRIVACY": {
+      "EYEBROW": "ToolHub · Quyền riêng tư",
+      "TITLE": "Chính sách quyền riêng tư",
+      "INTRODUCTION": "ToolHub đang ở giai đoạn MVP. Chính sách này mô tả cách phiên bản hiện tại xử lý dữ liệu.",
+      "SECTIONS": [
+        {
+          "HEADING": "Dữ liệu bạn nhập",
+          "PARAGRAPHS": [
+            "JSON Formatter xử lý nội dung hoàn toàn trong trình duyệt. ToolHub không gửi hoặc lưu nội dung JSON trên máy chủ.",
+            "Các công cụ chưa phát hành được đánh dấu “Đang phát triển” và chưa nhận dữ liệu đầu vào."
+          ]
+        },
+        {
+          "HEADING": "Tùy chọn giao diện",
+          "PARAGRAPHS": [
+            "Chế độ giao diện và ngôn ngữ được lưu cục bộ trong trình duyệt bằng các khóa th.theme.mode và th.locale. Đây là các tùy chọn duy nhất được lưu trong phiên bản hiện tại."
+          ]
+        },
+        {
+          "HEADING": "Phân tích và cookie",
+          "PARAGRAPHS": [
+            "Phiên bản MVP hiện chưa tích hợp analytics, quảng cáo, tài khoản hoặc cookie theo dõi."
+          ]
+        },
+        {
+          "HEADING": "Liên hệ",
+          "PARAGRAPHS": [
+            "Thông tin liên hệ chính thức sẽ được bổ sung trước khi website phát hành rộng rãi."
+          ]
+        }
+      ]
+    },
+    "TERMS": {
+      "EYEBROW": "ToolHub · Điều khoản",
+      "TITLE": "Điều khoản sử dụng",
+      "INTRODUCTION": "Khi sử dụng ToolHub, bạn đồng ý với các nguyên tắc sử dụng cơ bản dưới đây.",
+      "SECTIONS": [
+        {
+          "HEADING": "Cách sử dụng công cụ",
+          "PARAGRAPHS": [
+            "Bạn chịu trách nhiệm với dữ liệu mình nhập và kết quả do công cụ tạo ra. Hãy kiểm tra kết quả trước khi dùng cho công việc quan trọng.",
+            "Không sử dụng ToolHub cho mục đích trái pháp luật hoặc xâm phạm quyền của người khác."
+          ]
+        },
+        {
+          "HEADING": "Tính sẵn sàng",
+          "PARAGRAPHS": [
+            "ToolHub đang được phát triển. Công cụ có thể được cập nhật, tạm ngừng hoặc thay đổi mà không đảm bảo tính liên tục.",
+            "Các công cụ có nhãn “Đang phát triển” chưa sẵn sàng để sử dụng."
+          ]
+        },
+        {
+          "HEADING": "Liên hệ",
+          "PARAGRAPHS": [
+            "Thông tin liên hệ chính thức sẽ được bổ sung trước khi website phát hành rộng rãi."
+          ]
+        }
+      ]
+    },
+    "CONTACT": {
+      "EYEBROW": "ToolHub · Liên hệ",
+      "TITLE": "Liên hệ",
+      "INTRODUCTION": "ToolHub đang trong giai đoạn khởi tạo. Kênh liên hệ chính thức sẽ được cập nhật khi thông tin phát hành được chốt.",
+      "SECTIONS": [
+        {
+          "HEADING": "Góp ý về công cụ",
+          "PARAGRAPHS": [
+            "Các công cụ đang phát triển sẽ được bổ sung dần. Thông tin liên hệ hỗ trợ sẽ xuất hiện tại đây trước khi phát hành rộng rãi."
+          ]
+        }
+      ]
+    }
+  },
+  "NOT_FOUND": {
+    "CODE": "404 · Không tìm thấy trang",
+    "TITLE": "Có vẻ bạn đã đi nhầm đường.",
+    "DESCRIPTION": "Đường dẫn này không tồn tại hoặc đã được thay đổi.",
+    "HOME": "Về trang chủ"
+  },
+  "DESIGN_SYSTEM": {
+    "EYEBROW": "ToolHub foundations",
+    "FOUNDATION_KICKER": "01 · Nền tảng",
+    "TYPOGRAPHY_KICKER": "02 · Kiểu chữ",
+    "COMPONENTS_KICKER": "03 · Thành phần",
+    "PATTERNS_KICKER": "04 · Mẫu giao diện",
+    "DESCRIPTION": "Thành phần và token dùng chung cho giao diện ToolHub. Trang này chỉ khả dụng trong môi trường phát triển.",
+    "SWATCHES": {
+      "BRAND": "Màu thương hiệu",
+      "TEXT": "Văn bản chính",
+      "SURFACE": "Bề mặt",
+      "BORDER": "Viền",
+      "POSITIVE": "Tích cực",
+      "NEGATIVE": "Tiêu cực",
+      "WARNING": "Cảnh báo",
+      "FOCUS": "Vòng tiêu điểm"
+    },
+    "COLORS": "Màu sắc ngữ nghĩa",
+    "COLOR_HINT": "Thay theme để xem token cập nhật",
+    "TYPOGRAPHY": "Kiểu chữ Inter",
+    "COMPONENTS": "Button & controls",
+    "PATTERNS": "Tool card",
+    "SAMPLE_DISPLAY": "Mọi thứ gọn trong một nơi.",
+    "SAMPLE_BODY": "Công cụ nhỏ, hữu ích mỗi ngày.",
+    "SAMPLE_CAPTION": "Nội dung bổ trợ",
+    "TEXT_INPUT": "Ô nhập liệu",
+    "SELECT": "Danh sách chọn",
+    "CHOOSE_CATEGORY": "Chọn danh mục",
+    "ACTION_COMPLETE": "Thao tác đã hoàn tất.",
+    "WARNING": "Đây là trạng thái cảnh báo.",
+    "PRIMARY": "Chính",
+    "SECONDARY": "Phụ",
+    "DISABLED": "Đã tắt"
+  }
+}

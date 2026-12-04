@@ -134,6 +134,26 @@
   gap: var(--th-spacing-md);
 }
 
+.language-toggle {
+  display: inline-grid;
+  min-width: 2.5rem;
+  height: 2.5rem;
+  place-items: center;
+  padding: 0 var(--th-spacing-sm);
+  border: 1px solid var(--th-color-border-primary);
+  border-radius: var(--th-radius-full);
+  background: var(--th-color-bg-surface);
+  color: var(--th-color-text-secondary);
+  cursor: pointer;
+  font-size: var(--th-font-size-xs);
+  font-weight: 650;
+}
+
+.language-toggle:hover {
+  border-color: var(--th-color-border-brand);
+  color: var(--th-color-brand-primary);
+}
+
 .explore-link {
   display: inline-flex;
   min-height: 2.5rem;

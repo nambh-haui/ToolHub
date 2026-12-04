@@ -1,23 +1,27 @@
 <footer class="site-footer" id="about">
   <div class="footer-inner">
     <div class="footer-brand">
-      <a class="brand" routerLink="/" aria-label="ToolHub — về trang chủ">
+      <a
+        class="brand"
+        routerLink="/"
+        [attr.aria-label]="'ToolHub — ' + ('COMMON.HOME' | translate)"
+      >
         <span class="brand__mark"><th-icon name="wrench" [size]="18" /></span>
         <span class="brand__name">Tool<span>Hub</span></span>
       </a>
-      <p>Công cụ nhỏ, giúp công việc hằng ngày nhẹ nhàng hơn.</p>
+      <p>{{ 'COMMON.FOOTER.TAGLINE' | translate }}</p>
     </div>
 
-    <nav class="footer-links" aria-label="Liên kết">
-      <a routerLink="/" fragment="tools">Công cụ</a>
-      <a routerLink="/privacy">Quyền riêng tư</a>
-      <a routerLink="/terms">Điều khoản</a>
-      <a routerLink="/contact">Liên hệ</a>
+    <nav class="footer-links" [attr.aria-label]="'COMMON.FOOTER.LINKS' | translate">
+      <a routerLink="/" fragment="tools">{{ 'COMMON.TOOLS' | translate }}</a>
+      <a routerLink="/privacy">{{ 'COMMON.FOOTER.PRIVACY' | translate }}</a>
+      <a routerLink="/terms">{{ 'COMMON.FOOTER.TERMS' | translate }}</a>
+      <a routerLink="/contact">{{ 'COMMON.FOOTER.CONTACT' | translate }}</a>
       @if (developmentMode) {
         <a routerLink="/design-system">Design System</a>
       }
     </nav>
 
-    <p class="copyright">© {{ year }} ToolHub. Được tạo để hữu ích mỗi ngày.</p>
+    <p class="copyright">{{ 'COMMON.FOOTER.COPYRIGHT' | translate: { year: year } }}</p>
   </div>
 </footer>

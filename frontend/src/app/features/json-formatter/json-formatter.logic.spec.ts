@@ -19,6 +19,7 @@ describe('formatJson', () => {
   it('returns a useful message for empty input', () => {
     expect(formatJson('  ', 2)).toEqual({
       success: false,
+      kind: 'empty',
       message: 'Hãy nhập JSON để bắt đầu.',
     });
   });
